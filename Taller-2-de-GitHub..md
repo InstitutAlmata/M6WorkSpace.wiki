@@ -16,23 +16,31 @@
 
 * $ git log --oneline
 
-file:///home/gs/Escriptori/M6/Captures%20Taller%20II/1.png
+![1](https://user-images.githubusercontent.com/54844426/96006080-67ab3700-0e3d-11eb-9285-84899d156ba0.png)
 
 ### Creating a new branch.
 
 * $ git branch devel
 
+![2](https://user-images.githubusercontent.com/54844426/96006169-7eea2480-0e3d-11eb-91a9-572d7fa92875.png)
+
 ### HEAD pointer
 
 * $ git log --oneline --decorate
+
+![3](https://user-images.githubusercontent.com/54844426/96006176-80b3e800-0e3d-11eb-9eca-01fd7f21cd94.png)
 
 ### Switching branches.
 
 * $ git checkout devel
 
+![4](https://user-images.githubusercontent.com/54844426/96006179-814c7e80-0e3d-11eb-9c60-86af0df1c86d.png)
+
 ### Switching branches
 
 * $ git log --oneline --decorate
+
+![5](https://user-images.githubusercontent.com/54844426/96006183-81e51500-0e3d-11eb-8c36-ea8a10ca9bfb.png)
 
 
 ***
@@ -42,18 +50,29 @@ file:///home/gs/Escriptori/M6/Captures%20Taller%20II/1.png
 ### Making changes to devel branch.
 
 * $ emacs showing_log.md
+
+![6](https://user-images.githubusercontent.com/54844426/96006187-83164200-0e3d-11eb-84aa-66bd961a13a8.png)
+
 * git add showing_log.md
 * git commit -m "Add showing_log"
 
+![7](https://user-images.githubusercontent.com/54844426/96006192-84476f00-0e3d-11eb-9b35-54dc28b48d90.png)
+
 * git log --oneline --decorate
+
+![8](https://user-images.githubusercontent.com/54844426/96006198-85789c00-0e3d-11eb-8e32-3c9f1f711991.png)
 
 ### Switching back to master.
 
 * $ git checkout master
 
+![9](https://user-images.githubusercontent.com/54844426/96006201-86a9c900-0e3d-11eb-8a10-e42aa9e1d599.png)
+
 ### Merge devel into master: Fast-forward.
 
 * $ git merge devel
+
+![10](https://user-images.githubusercontent.com/54844426/96006204-87425f80-0e3d-11eb-8211-f3b2a45dda8d.png)
 
 ### Delete branch devel
 
