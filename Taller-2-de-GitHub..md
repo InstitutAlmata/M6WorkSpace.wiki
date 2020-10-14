@@ -16,7 +16,7 @@
 
 * $ git log --oneline
 
-
+file:///home/gs/Escriptori/M6/Captures%20Taller%20II/1.png
 
 ### Creating a new branch.
 
