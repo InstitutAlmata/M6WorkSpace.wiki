@@ -82,25 +82,38 @@
 
 * $ git log --all --decorate --oneline --graph
 
+![11](https://user-images.githubusercontent.com/54844426/96008316-bbb71b00-0e3f-11eb-971b-79f87a892425.png)
+
 ### Make changes in master branch.
 
 * $ emacs config.md
+
+![12](https://user-images.githubusercontent.com/54844426/96008320-bce84800-0e3f-11eb-8af1-7838f85601c9.png)
+
 * $ git add config.md
 * $ git commit -m "Add config.md"
+
+![13](https://user-images.githubusercontent.com/54844426/96008324-be197500-0e3f-11eb-812c-4bbfc0b77b28.png)
 
 ### Branches master and devel have diverged.
 
 * $ git log --all --decorate --oneline --graph
 
+![14](https://user-images.githubusercontent.com/54844426/96008332-bf4aa200-0e3f-11eb-9120-71250ec448c5.png)
+
 ### Merging devel into master: recursive strategy
 
 * $ git merge devel
+
+![15](https://user-images.githubusercontent.com/54844426/96008338-c07bcf00-0e3f-11eb-8438-aefce05f573e.png)
 
 * Merge made by the "recursive" strategy.
 
 ### Git created a merge commit - git log
 
 * $ git log --all --decorate --oneline --graph
+
+![16](https://user-images.githubusercontent.com/54844426/96008341-c1acfc00-0e3f-11eb-9eb9-836d605fa965.png)
 
 ### Another situation - Let's start over again
 
