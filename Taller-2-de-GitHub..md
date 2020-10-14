@@ -115,37 +115,6 @@
 
 ![16](https://user-images.githubusercontent.com/54844426/96008341-c1acfc00-0e3f-11eb-9eb9-836d605fa965.png)
 
-### Another situation - Let's start over again
-
-* $ git log --all --decorate --oneline --graph
-
-### Merging conflict
-
-* $ git checkout master
-* $ git merge devel
-
-* $ git show ccfc --name-only
-* $ git show 7b74c --name-only
-
-### Loot at index.md
-
-* $ cat index.md
-
-### Conflict resolution
-
-Edit index.md to resolve the conflict
-* $ emacs index.md
-
-Tell Git that you have resolved the conflict
-* $ git add index.md
-
-### Commit
-
-Commit
-* $ git commit
-
-A vim window opens with the message
-
 
 ***
 
