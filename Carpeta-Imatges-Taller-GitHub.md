@@ -1,1 +1,0 @@
-Imatges de GitHub.
