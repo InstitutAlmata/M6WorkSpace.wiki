@@ -124,29 +124,43 @@
 
 * $ git branch
 
+![17](https://user-images.githubusercontent.com/54844426/96011864-ca073600-0e43-11eb-98b5-010561392575.png)
+
 ### Listing all the local branches with last commit.
 
 * $ git branch -v
+
+![18](https://user-images.githubusercontent.com/54844426/96011868-cb386300-0e43-11eb-8c7f-c782a04b2cfb.png)
 
 ### Listing merged status of branches.
 
 Merged branches
 * $ git branch --merged
 
+![19](https://user-images.githubusercontent.com/54844426/96011875-cbd0f980-0e43-11eb-9da5-7c670e6a02be.png)
+
 Branches that have not been merged
 * $ git checkout -b new_branch
+
+![20](https://user-images.githubusercontent.com/54844426/96012419-5f0a2f00-0e44-11eb-9e65-fd2cfd4f3a2c.png)
 
 * $ date > newfile.md
 * $ git add newfile.md
 * $ git commit -m "Add a newfile"
 
+![21](https://user-images.githubusercontent.com/54844426/96012430-603b5c00-0e44-11eb-8ea2-903c17740ced.png)
+
 * $ git checkout master
 * $ git branch --no-merged
+
+![22](https://user-images.githubusercontent.com/54844426/96012432-616c8900-0e44-11eb-9044-2ecff82956aa.png)
 
 ### Deleting unmerged branches.
 
 * $ git branch -d new-branch
 * $ git branch -D new_branch
+
+![23](https://user-images.githubusercontent.com/54844426/96012434-62051f80-0e44-11eb-9eae-70e750729b77.png)
 
 
 ***
